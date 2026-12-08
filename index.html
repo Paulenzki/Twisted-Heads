@@ -15,3 +15,221 @@
   <!-- NAVIGATION -->
   <header class="navbar">
     <a href="#home" class="logo">TWISTED HEADS<span>®</span></a>
+
+    <nav>
+      <a href="#about">About</a>
+      <a href="#artists">Artists</a>
+      <a href="#projects">Projects</a>
+      <a href="#contact">Contact</a>
+    </nav>
+
+    <button class="menu-toggle" aria-label="Menü öffnen">☰</button>
+  </header>
+
+
+  <!-- HOME -->
+  <section id="home" class="hero">
+
+    <video class="hero-video" autoplay muted loop playsinline>
+      <source src="assets/hero.mp4" type="video/mp4">
+    </video>
+
+    <div class="hero-overlay"></div>
+
+    <div class="hero-content">
+      <p class="eyebrow">INDEPENDENT ARTIST COLLECTIVE</p>
+      <h1>TWISTED HEADS</h1>
+      <h2>COLLECTIVE</h2>
+      <a href="#about" class="hero-link">DISCOVER OUR WORLD ↓</a>
+    </div>
+
+    <div class="hero-bottom">
+      <span>ACROBATICS · DANCE · PERFORMANCE</span>
+      <span>TWISTED HEADS COLLECTIVE</span>
+    </div>
+
+  </section>
+
+
+  <!-- ABOUT -->
+  <section id="about" class="section about">
+
+    <div class="section-heading">
+      <span class="section-number">01 / ABOUT</span>
+      <h2>WHO WE ARE<span class="dot">.</span></h2>
+    </div>
+
+    <div class="about-grid">
+
+      <div class="about-text">
+        <h3>Movement brings us together.</h3>
+
+        <p>
+          We are Twisted Heads Collective – a group of artists
+          connected through movement, creativity and the love
+          of performance.
+        </p>
+
+        <p>
+          Combining acrobatics, breakdance and contemporary
+          influences, we create performances that bring energy,
+          expression and a little surprise to the streets.
+        </p>
+      </div>
+
+      <div class="image-frame">
+        <img src="assets/about.jpg" alt="Twisted Heads Collective">
+      </div>
+
+    </div>
+  </section>
+
+
+  <!-- ARTISTS -->
+  <section id="artists" class="section artists">
+
+    <div class="section-heading">
+      <span class="section-number">02 / THE PEOPLE</span>
+      <h2>MEET THE ARTISTS<span class="dot">.</span></h2>
+    </div>
+
+    <!-- ARTIST 01 -->
+    <article class="artist-row">
+
+      <div class="artist-info">
+        <span class="artist-label">ARTIST 01</span>
+        <h3>YOUR NAME</h3>
+        <p class="artist-role">Acrobatics · Breakdance</p>
+        <p>
+          Write a short introduction about this artist,
+          their style, personality and creative background.
+        </p>
+      </div>
+
+      <div class="artist-image">
+        <img src="assets/artist-1.jpg" alt="Artist 1">
+      </div>
+
+    </article>
+
+    <!-- ARTIST 02 -->
+    <article class="artist-row reverse">
+
+      <div class="artist-info">
+        <span class="artist-label">ARTIST 02</span>
+        <h3>YOUR NAME</h3>
+        <p class="artist-role">Dance · Performance</p>
+        <p>
+          Write a short introduction about this artist,
+          their skills and what makes them unique.
+        </p>
+      </div>
+
+      <div class="artist-image">
+        <img src="assets/artist-2.jpg" alt="Artist 2">
+      </div>
+
+    </article>
+
+  </section>
+
+
+  <!-- PROJECTS -->
+  <section id="projects" class="section projects">
+
+    <div class="section-heading">
+      <span class="section-number">03 / OUR WORK</span>
+      <h2>PROJECTS & SHOWS<span class="dot">.</span></h2>
+      <p>A glimpse into what we do.</p>
+    </div>
+
+    <!-- PROJECT 01 -->
+    <article class="project-card">
+
+      <div class="project-heading">
+        <span>PROJECT 001</span>
+        <span>SHOWREEL</span>
+      </div>
+
+      <div class="video-wrapper">
+        <iframe
+          src="https://www.youtube-nocookie.com/embed/DEINE_VIDEO_ID"
+          title="Twisted Heads Showreel"
+          allowfullscreen>
+        </iframe>
+      </div>
+
+      <div class="project-description">
+        <h3>OUR FIRST SHOWREEL</h3>
+        <p>
+          A glimpse into our performances, movement
+          and creative world.
+        </p>
+      </div>
+
+    </article>
+
+    <!-- Weitere Projekte können später hier ergänzt werden -->
+
+  </section>
+
+
+  <!-- CONTACT -->
+  <section id="contact" class="section contact">
+
+    <span class="section-number">04 / GET IN TOUCH</span>
+
+    <h2>LET'S CREATE<br>SOMETHING TOGETHER<span class="dot">.</span></h2>
+
+    <p>
+      Interested in a performance, collaboration or just want
+      to say hello? We'd love to hear from you.
+    </p>
+
+    <a href="mailto:DEINE-MAIL@BEISPIEL.DE" class="contact-button">
+      WRITE US AN EMAIL ↗
+    </a>
+
+    <a href="https://www.instagram.com/DEIN_INSTAGRAM/"
+       target="_blank"
+       rel="noopener noreferrer"
+       class="instagram-link">
+      FOLLOW US ON INSTAGRAM ↗
+    </a>
+
+  </section>
+
+
+  <!-- FOOTER -->
+  <footer class="footer">
+
+    <a href="#home" class="footer-logo">TWISTED HEADS®</a>
+
+    <span>© 2026 TWISTED HEADS COLLECTIVE</span>
+
+    <div class="footer-links">
+      <a href="impressum.html">Impressum</a>
+      <a href="datenschutz.html">Datenschutz</a>
+    </div>
+
+  </footer>
+
+
+  <!-- MOBILE NAVIGATION -->
+  <script>
+    const menuButton = document.querySelector(".menu-toggle");
+    const nav = document.querySelector(".navbar nav");
+
+    menuButton.addEventListener("click", () => {
+      nav.classList.toggle("active");
+    });
+
+    nav.querySelectorAll("a").forEach(link => {
+      link.addEventListener("click", () => {
+        nav.classList.remove("active");
+      });
+    });
+  </script>
+
+</body>
+</html>
