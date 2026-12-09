@@ -96,6 +96,42 @@ img {
   display: none;
 }
 
+/* LANGUAGE SWITCH */
+
+.nav-actions {
+  display: flex;
+  align-items: center;
+  gap: 22px;
+}
+
+.language-switch {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+  font-size: 11px;
+  font-weight: 800;
+  letter-spacing: 1px;
+}
+
+.language-button {
+  border: 0;
+  background: transparent;
+  color: var(--muted);
+  font: inherit;
+  cursor: pointer;
+  padding: 5px 2px;
+  transition: color 0.2s ease;
+}
+
+.language-button:hover,
+.language-button.active {
+  color: var(--accent);
+}
+
+.language-switch > span {
+  color: var(--muted);
+}
+
 /* 4. STARTSEITE / HERO */
 
 .hero {
@@ -190,15 +226,6 @@ img {
   padding: 120px 10%;
 }
 
-.section-number {
-  display: block;
-  color: var(--accent);
-  font-size: 11px;
-  font-weight: 800;
-  letter-spacing: 3px;
-  margin-bottom: 18px;
-}
-
 .section-heading {
   margin-bottom: 65px;
 }
@@ -260,13 +287,6 @@ img {
   border-bottom: 1px solid rgba(41,53,41,0.2);
 }
 
-.artist-label {
-  font-size: 11px;
-  color: var(--green);
-  font-weight: 800;
-  letter-spacing: 3px;
-}
-
 .artist-info h3 {
   font-size: 45px;
   margin-top: 10px;
@@ -308,55 +328,6 @@ img {
   margin-top: 18px;
 }
 
-.project-card {
-  margin-bottom: 90px;
-}
-
-.project-heading {
-  display: flex;
-  justify-content: space-between;
-  font-size: 11px;
-  font-weight: 800;
-  letter-spacing: 2px;
-  padding-bottom: 15px;
-}
-
-.project-heading span:last-child {
-  color: var(--accent);
-}
-
-.video-wrapper {
-  position: relative;
-  width: 100%;
-  aspect-ratio: 16 / 9;
-  background: var(--green);
-  overflow: hidden;
-  border: 5px solid var(--sage);
-  border-radius: 18px;
-}
-
-.video-wrapper iframe {
-  position: absolute;
-  inset: 0;
-  width: 100%;
-  height: 100%;
-  border: none;
-}
-
-.project-description {
-  margin-top: 25px;
-  max-width: 650px;
-}
-
-.project-description h3 {
-  font-size: 27px;
-  margin-bottom: 10px;
-}
-
-.project-description p {
-  color: var(--muted);
-}
-
 /* 9. CONTACT */
 
 .contact {
@@ -364,10 +335,6 @@ img {
   color: var(--background);
   text-align: center;
   padding: 130px 10%;
-}
-
-.contact .section-number {
-  color: var(--yellow);
 }
 
 .contact h2 {
@@ -456,6 +423,14 @@ img {
     border: none;
     font-size: 25px;
     cursor: pointer;
+  }
+
+  .nav-actions {
+    gap: 16px;
+  }
+
+  .language-switch {
+    font-size: 11px;
   }
 
   .navbar nav {
