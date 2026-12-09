@@ -1,3 +1,4 @@
+
 <!DOCTYPE html>
 <html lang="de">
 <head>
@@ -5,7 +6,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
   <title>Twisted Heads Collective</title>
-  <meta name="description" content="Twisted Heads Collective – Acrobatics, Dance and Street Performances.">
+  <meta name="description" content="Twisted Heads Collective – Acrobatics, Dance and Performance.">
 
   <link rel="stylesheet" href="style.css">
 </head>
@@ -17,15 +18,22 @@
     <a href="#home" class="logo">TWISTED HEADS<span>®</span></a>
 
     <nav>
-      <a href="#about">About</a>
-      <a href="#artists">Artists</a>
-      <a href="#projects">Projects</a>
-      <a href="#contact">Contact</a>
+      <a href="#about" data-i18n="navAbout">About</a>
+      <a href="#artists" data-i18n="navArtists">Artists</a>
+      <a href="#projects" data-i18n="navProjects">Projects</a>
+      <a href="#contact" data-i18n="navContact">Contact</a>
     </nav>
 
-    <button class="menu-toggle" aria-label="Menü öffnen">☰</button>
-  </header>
+    <div class="nav-actions">
+      <div class="language-switch">
+        <button class="language-button active" data-lang="de" aria-pressed="true">DE</button>
+        <span>/</span>
+        <button class="language-button" data-lang="en" aria-pressed="false">EN</button>
+      </div>
 
+      <button class="menu-toggle" aria-label="Menü öffnen" aria-expanded="false">☰</button>
+    </div>
+  </header>
 
   <!-- HOME -->
   <section id="home" class="hero">
@@ -37,44 +45,35 @@
     <div class="hero-overlay"></div>
 
     <div class="hero-content">
-      <p class="eyebrow">INDEPENDENT ARTIST COLLECTIVE</p>
+      <p class="eyebrow" data-i18n="eyebrow">INDEPENDENT ARTIST COLLECTIVE</p>
       <h1>TWISTED HEADS</h1>
       <h2>COLLECTIVE</h2>
-      <a href="#about" class="hero-link">DISCOVER OUR WORLD ↓</a>
+      <a href="#about" class="hero-link" data-i18n="heroLink">DISCOVER OUR WORLD ↓</a>
     </div>
 
     <div class="hero-bottom">
-      <span>ACROBATICS · DANCE · PERFORMANCE</span>
+      <span data-i18n="heroDisciplines">ACROBATICS · DANCE · PERFORMANCE</span>
       <span>TWISTED HEADS COLLECTIVE</span>
     </div>
 
   </section>
 
-
   <!-- ABOUT -->
   <section id="about" class="section about">
 
     <div class="section-heading">
-      <span class="section-number">01 / ABOUT</span>
-      <h2>WHO WE ARE<span class="dot">.</span></h2>
+      <h2 data-i18n-html="aboutHeading">WHO WE ARE<span class="dot">.</span></h2>
     </div>
 
     <div class="about-grid">
 
       <div class="about-text">
-        <h3>Movement brings us together.</h3>
+        <h3 data-i18n="aboutSubheading">Movement brings us together.</h3>
 
-        <p>
-          We are Twisted Heads Collective – a group of artists
-          connected through movement, creativity and the love
-          of performance.
-        </p>
-
-        <p>
-          Combining acrobatics, breakdance and contemporary
-          influences, we create performances that bring energy,
-          expression and a little surprise to the streets.
-        </p>
+        <p data-i18n="aboutParagraph1"></p>
+        <p data-i18n="aboutParagraph2"></p>
+        <p data-i18n="aboutParagraph3"></p>
+        <p data-i18n="aboutParagraph4"></p>
       </div>
 
       <div class="image-frame">
@@ -84,121 +83,89 @@
     </div>
   </section>
 
-
   <!-- ARTISTS -->
   <section id="artists" class="section artists">
 
     <div class="section-heading">
-      <span class="section-number">02 / THE PEOPLE</span>
-      <h2>MEET THE ARTISTS<span class="dot">.</span></h2>
+      <h2 data-i18n-html="artistsHeading">MEET THE ARTISTS<span class="dot">.</span></h2>
     </div>
 
-    <!-- ARTIST 01 -->
+    <!-- LENZ DAMBECK -->
     <article class="artist-row">
 
       <div class="artist-info">
-        <span class="artist-label">ARTIST 01</span>
-        <h3>YOUR NAME</h3>
-        <p class="artist-role">Acrobatics · Breakdance</p>
-        <p>
-          Write a short introduction about this artist,
-          their style, personality and creative background.
+        <h3>Lenz Dambeck</h3>
+
+        <p class="artist-role" data-i18n="lenzRole">
+          Handbalance · H2H Acrobatics · Breakdance
         </p>
+
+        <p data-i18n="lenzBio"></p>
       </div>
 
       <div class="artist-image">
-        <img src="assets/artist-1.jpg" alt="Artist 1">
+        <img src="assets/Artist-1.jpg" alt="Lenz Dambeck">
       </div>
 
     </article>
 
-    <!-- ARTIST 02 -->
+    <!-- LUKAS KASTL -->
     <article class="artist-row reverse">
 
       <div class="artist-info">
-        <span class="artist-label">ARTIST 02</span>
-        <h3>YOUR NAME</h3>
-        <p class="artist-role">Dance · Performance</p>
-        <p>
-          Write a short introduction about this artist,
-          their skills and what makes them unique.
+        <h3>Lukas Kastl</h3>
+
+        <p class="artist-role" data-i18n="lukasRole">
+          Breakdance · Tricking · Contact Staff
         </p>
+
+        <p data-i18n="lukasBio"></p>
       </div>
 
       <div class="artist-image">
-        <img src="assets/artist-2.jpg" alt="Artist 2">
+        <img src="assets/artist-2.jpg" alt="Lukas Kastl">
       </div>
 
     </article>
 
   </section>
-
 
   <!-- PROJECTS -->
   <section id="projects" class="section projects">
 
     <div class="section-heading">
-      <span class="section-number">03 / OUR WORK</span>
-      <h2>PROJECTS & SHOWS<span class="dot">.</span></h2>
-      <p>A glimpse into what we do.</p>
+      <h2 data-i18n-html="projectsHeading">PROJECTS &amp; SHOWS<span class="dot">.</span></h2>
+      <p data-i18n="projectsIntro">A glimpse into our artistic work.</p>
     </div>
-
-    <!-- PROJECT 01 -->
-    <article class="project-card">
-
-      <div class="project-heading">
-        <span>PROJECT 001</span>
-        <span>SHOWREEL</span>
-      </div>
-
-      <div class="video-wrapper">
-        <iframe
-          src="https://www.youtube-nocookie.com/embed/DEINE_VIDEO_ID"
-          title="Twisted Heads Showreel"
-          allowfullscreen>
-        </iframe>
-      </div>
-
-      <div class="project-description">
-        <h3>OUR FIRST SHOWREEL</h3>
-        <p>
-          A glimpse into our performances, movement
-          and creative world.
-        </p>
-      </div>
-
-    </article>
 
     <!-- Weitere Projekte können später hier ergänzt werden -->
 
   </section>
 
-
   <!-- CONTACT -->
   <section id="contact" class="section contact">
 
-    <span class="section-number">04 / GET IN TOUCH</span>
+    <h2 data-i18n-html="contactHeading">
+      LET'S CREATE<br>SOMETHING TOGETHER<span class="dot">.</span>
+    </h2>
 
-    <h2>LET'S CREATE<br>SOMETHING TOGETHER<span class="dot">.</span></h2>
+    <p data-i18n="contactText"></p>
 
-    <p>
-      Interested in a performance, collaboration or just want
-      to say hello? We'd love to hear from you.
-    </p>
-
-    <a href="mailto:DEINE-MAIL@BEISPIEL.DE" class="contact-button">
+    <a href="mailto:DEINE-MAIL@BEISPIEL.DE"
+       class="contact-button"
+       data-i18n="contactButton">
       WRITE US AN EMAIL ↗
     </a>
 
     <a href="https://www.instagram.com/DEIN_INSTAGRAM/"
        target="_blank"
        rel="noopener noreferrer"
-       class="instagram-link">
+       class="instagram-link"
+       data-i18n="instagramLink">
       FOLLOW US ON INSTAGRAM ↗
     </a>
 
   </section>
-
 
   <!-- FOOTER -->
   <footer class="footer">
@@ -208,27 +175,91 @@
     <span>© 2026 TWISTED HEADS COLLECTIVE</span>
 
     <div class="footer-links">
-      <a href="impressum.html">Impressum</a>
-      <a href="datenschutz.html">Datenschutz</a>
+      <a href="impressum.html" data-i18n="imprint">Impressum</a>
+      <a href="datenschutz.html" data-i18n="privacy">Datenschutz</a>
     </div>
 
   </footer>
 
+  <!-- SCRIPTS -->
+  <script src="translations.js"></script>
 
-  <!-- MOBILE NAVIGATION -->
   <script>
     const menuButton = document.querySelector(".menu-toggle");
     const nav = document.querySelector(".navbar nav");
+    const languageButtons = document.querySelectorAll(".language-button");
 
+    // Mobile navigation
     menuButton.addEventListener("click", () => {
-      nav.classList.toggle("active");
+      const isOpen = nav.classList.toggle("active");
+
+      menuButton.setAttribute("aria-expanded", String(isOpen));
+      menuButton.setAttribute(
+        "aria-label",
+        isOpen ? "Menü schließen" : "Menü öffnen"
+      );
     });
 
     nav.querySelectorAll("a").forEach(link => {
       link.addEventListener("click", () => {
         nav.classList.remove("active");
+        menuButton.setAttribute("aria-expanded", "false");
       });
     });
+
+    // Language switch
+    function setLanguage(language) {
+      const translations = window.siteTranslations[language];
+
+      if (!translations) return;
+
+      document.documentElement.lang = language;
+
+      document.querySelectorAll("[data-i18n]").forEach(element => {
+        const key = element.dataset.i18n;
+
+        if (translations[key] !== undefined) {
+          element.textContent = translations[key];
+        }
+      });
+
+      document.querySelectorAll("[data-i18n-html]").forEach(element => {
+        const key = element.dataset.i18nHtml;
+
+        if (translations[key] !== undefined) {
+          element.innerHTML = translations[key];
+        }
+      });
+
+      languageButtons.forEach(button => {
+        const isActive = button.dataset.lang === language;
+
+        button.classList.toggle("active", isActive);
+        button.setAttribute("aria-pressed", String(isActive));
+      });
+
+      try {
+        localStorage.setItem("thc-language", language);
+      } catch (error) {
+        // Website funktioniert auch ohne localStorage.
+      }
+    }
+
+    languageButtons.forEach(button => {
+      button.addEventListener("click", () => {
+        setLanguage(button.dataset.lang);
+      });
+    });
+
+    let savedLanguage = "de";
+
+    try {
+      savedLanguage = localStorage.getItem("thc-language") || "de";
+    } catch (error) {
+      savedLanguage = "de";
+    }
+
+    setLanguage(savedLanguage === "en" ? "en" : "de");
   </script>
 
 </body>
