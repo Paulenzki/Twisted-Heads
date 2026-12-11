@@ -509,31 +509,74 @@ img {
   }
 }
 
-/* Legal pages: Impressum & Datenschutz */
-.legal-page {
-  max-width: 850px;
-  margin: 0 auto;
-  padding: 140px 25px 80px;
+/* LEGAL PAGES – IMPRESSUM & DATENSCHUTZ */
+
+body:has(.legal-page) {
+  background: var(--background);
   color: var(--text);
+}
+
+.legal-page {
+  width: min(100% - 48px, 850px);
+  margin: 0 auto;
+  padding: 150px 0 100px;
+  color: var(--text);
+  font-family: inherit;
+  font-size: 16px;
   line-height: 1.8;
+  text-align: left;
 }
 
 .legal-page h1 {
-  font-size: clamp(2.5rem, 6vw, 4rem);
-  margin-bottom: 45px;
+  font-size: clamp(42px, 6vw, 68px);
+  line-height: 1.1;
+  letter-spacing: -2px;
+  color: var(--green);
+  margin: 0 0 55px;
 }
 
 .legal-page h2 {
-  font-size: 1.3rem;
-  margin-top: 35px;
-  margin-bottom: 10px;
+  font-size: 22px;
+  line-height: 1.3;
+  color: var(--text);
+  margin: 42px 0 14px;
 }
 
 .legal-page p {
-  margin-bottom: 20px;
+  color: var(--text);
+  margin: 0 0 22px;
+  max-width: 700px;
+}
+
+.legal-page strong {
+  color: var(--green);
 }
 
 .legal-page a {
+  color: var(--green);
+  text-decoration: underline;
+  text-underline-offset: 4px;
+}
+
+.legal-page a:hover {
+  color: var(--accent);
+}
+
+@media (max-width: 600px) {
+  .legal-page {
+    padding-top: 110px;
+    padding-bottom: 60px;
+  }
+
+  .legal-page h1 {
+    margin-bottom: 38px;
+  }
+
+  .legal-page h2 {
+    font-size: 19px;
+  }
+}
+egal-page a {
   color: var(--green);
   text-decoration: underline;
 }
