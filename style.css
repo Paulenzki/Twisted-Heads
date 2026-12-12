@@ -576,3 +576,37 @@ body:has(.legal-page) {
     font-size: 19px;
   }
 }
+/* LINKS ZURÜCK ZUR STARTSEITE */
+
+.legal-back {
+  display: inline-block;
+  margin-bottom: 65px;
+  color: var(--muted);
+  font-size: 11px;
+  letter-spacing: 2px;
+  font-weight: 600;
+  text-decoration: none;
+  transition: color 0.3s ease;
+}
+
+.legal-back:hover {
+  color: var(--accent);
+}
+
+.legal-footer {
+  margin-top: 40px;
+}
+
+.legal-footer a {
+  color: var(--accent);
+  font-weight: 600;
+  text-decoration: none;
+  text-underline-offset: 5px;
+  border-bottom: 1px solid var(--accent);
+  padding-bottom: 4px;
+}
+
+.legal-footer a:hover {
+  color: var(--green);
+  border-color: var(--green);
+}
