@@ -614,7 +614,7 @@ body:has(.legal-page) {
 
 .contact-email {
   display: inline-block;
-  margin: 30px 0 35px;
+  margin: 10px 0 55px;
   color: var(--text);
   font-size: clamp(1.2rem, 2.5vw, 1.8rem);
   font-weight: 500;
