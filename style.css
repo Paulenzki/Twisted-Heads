@@ -576,7 +576,3 @@ body:has(.legal-page) {
     font-size: 19px;
   }
 }
-egal-page a {
-  color: var(--green);
-  text-decoration: underline;
-}
