@@ -610,3 +610,34 @@ body:has(.legal-page) {
   color: var(--green);
   border-color: var(--green);
 }
+/* CONTACT EMAIL */
+
+.contact-email {
+  display: inline-block;
+  margin: 30px 0 35px;
+  color: var(--text);
+  font-size: clamp(1.2rem, 2.5vw, 1.8rem);
+  font-weight: 500;
+  text-decoration: none;
+  letter-spacing: 0.5px;
+  transition: color 0.3s ease;
+}
+
+.contact-email:hover {
+  color: var(--accent);
+}
+
+.contact-links {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 30px;
+  flex-wrap: wrap;
+}
+
+@media (max-width: 600px) {
+  .contact-links {
+    flex-direction: column;
+    gap: 20px;
+  }
+}
