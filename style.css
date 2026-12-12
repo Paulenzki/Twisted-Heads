@@ -580,7 +580,7 @@ body:has(.legal-page) {
 
 .legal-back {
   display: inline-block;
-  margin-bottom: 65px;
+  margin-bottom: 85px;
   color: var(--muted);
   font-size: 11px;
   letter-spacing: 2px;
