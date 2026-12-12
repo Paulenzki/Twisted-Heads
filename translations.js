@@ -56,7 +56,9 @@ window.siteTranslations = {
 
     projectsIntro:
       "Ein Einblick in unsere künstlerische Arbeit.",
-
+    
+    yeahChairDescription: "Zwei Fremde begegnen sich – neugierig, ein wenig verwundert und zunächst scheinbar aus ganz unterschiedlichen Welten. Doch je näher sie sich kommen, desto mehr entdecken sie, wie viel sie gemeinsam haben. Aus dieser unerwarteten Begegnung entsteht YEAH CHAIR – eine lebendige Mischung aus spielerischer Interaktion, kreativer Bewegung und mitreißender Akrobatik. Mit Humor, Energie und überraschenden Tricks nehmen die beiden Künstler das Publikum mit in ihre ganz eigene Welt.",
+ 
     contactHeading:
       'LASST UNS<br>ETWAS ZUSAMMEN ERSCHAFFEN<span class="dot">.</span>',
 
@@ -131,6 +133,8 @@ window.siteTranslations = {
     projectsIntro:
       "A glimpse into our artistic work.",
 
+    yeahChairDescription: "Two strangers meet – curious, a little bewildered, and seemingly from completely different worlds. But as they get closer, they discover just how much they have in common. Out of this unexpected encounter emerges YEAH CHAIR – a lively fusion of playful interaction, creative movement and captivating acrobatics. With humor, energy and surprising tricks, the two performers invite the audience into their very own world.",
+    
     contactHeading:
       'LET’S CREATE<br>SOMETHING TOGETHER<span class="dot">.</span>',
 
