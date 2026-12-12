@@ -649,7 +649,6 @@ body:has(.legal-page) {
   max-width: 1100px;
   margin: 40px auto 0;
 }
-
 .showreel-video {
   display: block;
   position: relative;
@@ -658,6 +657,7 @@ body:has(.legal-page) {
   aspect-ratio: 16 / 9;
   overflow: hidden;
   background: #000;
+  margin: 0 auto;
 }
 
 .showreel-video iframe {
@@ -675,7 +675,7 @@ body:has(.legal-page) {
 .showreel-description {
   max-width: 950px;
   margin: 30px auto 0;
-  text-align: left;
+  text-align: centre;
 }
 
 .showreel-description p {
