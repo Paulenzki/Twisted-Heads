@@ -673,7 +673,7 @@ body:has(.legal-page) {
 }
 
 .showreel-description {
-  max-width: 750px;
+  max-width: 950px;
   margin: 30px auto 0;
   text-align: left;
 }
