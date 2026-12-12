@@ -57,7 +57,7 @@ window.siteTranslations = {
     projectsIntro:
       "Ein Einblick in unsere künstlerische Arbeit.",
     
-    yeahChairDescription: "Zwei Fremde begegnen sich – neugierig, ein wenig verwundert und zunächst scheinbar aus ganz unterschiedlichen Welten. Doch je näher sie sich kommen, desto mehr entdecken sie, wie viel sie gemeinsam haben. Aus dieser unerwarteten Begegnung entsteht YEAH CHAIR – eine lebendige Mischung aus spielerischer Interaktion, kreativer Bewegung und mitreißender Akrobatik. Mit Humor, Energie und überraschenden Tricks nehmen die beiden Künstler das Publikum mit in ihre ganz eigene Welt.",
+    yeahChairDescription: "Zwei Fremde, zwei Stühle und irgendwie läuft alles ein bisschen anders als gedacht. Was als vorsichtige Begegnung beginnt, entwickelt sich schnell zu einem Spiel aus Ähnlichkeiten, Missverständnissen und unerwarteten Wendungen. Zwischen Akrobatik, Bewegung und einer guten Portion Chaos versuchen die beiden, ihren ganz eigenen Rhythmus zu finden. Mal sind sie sich verblüffend ähnlich, mal könnten sie unterschiedlicher kaum sein. Nicht immer läuft alles nach Plan – aber vielleicht ist genau das der Plan. YEAH CHAIR ist eine Hommage an das Unperfekte, das Miteinander und die kleinen Absurditäten des Lebens.",
 
     yeahChairDuration: "~20 Minuten",
     
@@ -135,7 +135,7 @@ window.siteTranslations = {
     projectsIntro:
       "A glimpse into our artistic work.",
 
-    yeahChairDescription: "Two strangers meet – curious, a little bewildered, and seemingly from completely different worlds. But as they get closer, they discover just how much they have in common. Out of this unexpected encounter emerges YEAH CHAIR – a lively fusion of playful interaction, creative movement and captivating acrobatics. With humor, energy and surprising tricks, the two performers invite the audience into their very own world.",
+    yeahChairDescription: "Two strangers, two chairs, and somehow nothing quite goes as expected. What begins as a cautious encounter quickly turns into a playful game of similarities, misunderstandings and unexpected twists. Somewhere between acrobatics, movement and a healthy dose of chaos, the two try to find their own rhythm. Sometimes they seem remarkably alike, other times they couldn't be more different. Things don't always go according to plan – but maybe that's exactly the plan. YEAH CHAIR is a little tribute to imperfection, human connection and the absurdities of everyday life.",
 
     yeahChairDuration: "~20 minutes",
     
