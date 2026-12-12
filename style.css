@@ -692,3 +692,51 @@ body:has(.legal-page) {
     margin-top: 20px;
   }
 }
+
+/* CONTACT SECTION – REFINED */
+
+.contact {
+  text-align: center;
+}
+
+.contact-email {
+  display: inline-block;
+  margin: 35px 0 40px;
+  color: #F2EBDD;
+  font-size: clamp(1.3rem, 2.5vw, 2rem);
+  font-weight: 500;
+  text-decoration: none;
+  letter-spacing: 0.5px;
+  transition: opacity 0.3s ease;
+}
+
+.contact-email:hover {
+  opacity: 0.7;
+}
+
+.contact-links {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 25px;
+  flex-wrap: wrap;
+  width: 100%;
+}
+
+.contact-links .contact-button,
+.contact-links .instagram-link {
+  margin: 0;
+}
+
+@media (max-width: 600px) {
+  .contact-email {
+    margin: 25px 0 30px;
+    font-size: 1.2rem;
+  }
+
+  .contact-links {
+    flex-direction: column;
+    gap: 22px;
+  }
+}
+
