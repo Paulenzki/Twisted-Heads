@@ -43,7 +43,7 @@ window.siteTranslations = {
       "Handbalance · H2H-Akrobatik · Breakdance",
 
     lenzBio:
-      "Lenz entdeckte vor über zwölf Jahren seine Leidenschaft für Bewegung durch Breakdance – am selben Ort, an dem auch Lukas seine tänzerischen Wurzeln fand. Was zunächst auf dem Dancefloor begann, entwickelte sich Schritt für Schritt zu einer tieferen Auseinandersetzung mit körperlichem Ausdruck. Über Handbalance und Partnerakrobatik fand er schließlich seinen Weg in die Welt des Circus. Zusammenarbeiten in Tanz, Circus und Theater prägten seine künstlerische Perspektive und erweiterten sein Bewegungsrepertoire. Heute verbindet Lenz Kraft, Präzision und Kreativität und erkundet stetig neue Möglichkeiten der Bewegung.",
+      "Schon in jungen Jahren entdeckte Lenz durch Breakdance seine Leidenschaft für Bewegung. Was zunächst mit Tanz begann, entwickelte sich nach und nach zu einer vielseitigen Auseinandersetzung mit körperlichem Ausdruck. Über Handbalance und Partnerakrobatik fand er schließlich seinen Weg in die Welt des Circus. Nationale und internationale Zusammenarbeiten in Tanz, Circus und Theater prägten seine künstlerische Perspektive und erweiterten sein Bewegungsrepertoire. Heute verbindet Lenz Kraft, Präzision und Kreativität und erkundet stetig neue Möglichkeiten der Bewegung.",
 
     lukasRole:
       "Breakdance · Tricking · Contact Staff",
@@ -121,7 +121,7 @@ window.siteTranslations = {
       "Handbalance · H2H Acrobatics · Breakdance",
 
     lenzBio:
-      "Lenz discovered his passion for movement through breakdance over twelve years ago, sharing the same beginnings as Lukas. What started on the dance floor gradually evolved into a deeper exploration of physical expression. Drawn to handbalancing and partner acrobatics, he found his way into the world of circus. Collaborations across dance, circus and theatre shaped his artistic perspective and expanded his movement vocabulary. Today, Lenz combines strength, precision and creativity, constantly exploring new possibilities within the art of movement.",
+      "From an early age, Lenz discovered his passion for movement through breakdance. What began with dance gradually evolved into a deeper exploration of physical expression. Through hand balancing and partner acrobatics, he eventually found his way into the world of circus. National and international collaborations across dance, circus and theatre have shaped his artistic perspective and expanded his movement vocabulary. Today, Lenz combines strength, precision and creativity, continuously exploring new possibilities of movement.",
 
     lukasRole:
       "Breakdance · Tricking · Contact Staff",
